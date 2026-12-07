@@ -32,6 +32,7 @@
 ---
 
 [![EnderDevelopmentTemplate](https://img.shields.io/github/v/tag/ender-development/EnderDevelopmentTemplate?label=%E2%98%95%20EnderDevelopmentTemplate&labelColor=06060a&color=ae45ff)](https://github.com/Ender-Development/EnderDevelopmentTemplate)
+[![AllTheOverlays](https://img.shields.io/github/v/tag/ender-development/AllTheOverlays?label=%E2%98%95%20AllTheOverlays&labelColor=06060a&color=ae45ff)](https://github.com/Ender-Development/AllTheOverlays)
 
 ---
 
